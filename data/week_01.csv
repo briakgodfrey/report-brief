@@ -1,0 +1,6 @@
+route,planned_stops,completed_stops,late_stops,miles,notes
+R01,12,12,0,84,
+R02,10,9,2,97,Customer not home at stop 7
+R03,14,14,1,110,
+R04,8,6,3,72,Truck arrived 45 min late to dock
+R05,11,11,0,65,
