@@ -1,0 +1,5 @@
+route,planned_stops,completed_stops,late_stops,miles,notes
+R01,10,8,1,88,Two orders rescheduled by customer
+R02,12,12,0,95,
+R03,5,4,2,61,Forklift down at pickup
+R04,9,9,1,70,

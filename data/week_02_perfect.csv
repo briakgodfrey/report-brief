@@ -1,0 +1,5 @@
+route,planned_stops,completed_stops,late_stops,miles,notes
+R01,12,12,0,80,
+R02,9,9,0,91,
+R03,13,13,0,104,
+R04,10,10,0,77,
